@@ -16,5 +16,8 @@ class Solution {
         }
      return [...mp.values()]
     }
-
+    // Feature	Plain Object ({})	Map (new Map())
+    // Get all values	Object.values(obj)	[...mp.values()] or Array.from(mp.values())
+    // Get all keys	Object.keys(obj)	[...mp.keys()]
+    // Get key-value pairs	Object.entries(obj)	[...mp.entries()] or [...mp]
 }
